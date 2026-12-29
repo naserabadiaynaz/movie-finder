@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#000000" />
+  <title>Movie Finder | IMDb</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header">
+
+    <a href="#" class="logo" aria-label="IMDb Home">
+      IMDb
+    </a>
+
+    <div class="search-box">
+      <input
+        type="text"
+        placeholder="Search IMDb"
+        aria-label="Search movies"
+      />
+      <span class="search-icon" aria-hidden="true">⌕</span>
+    </div>
+
+    <button
+      type="button"
+      class="genres-btn"
+      aria-label="Browse genres"
+    >
+      Genres <span>▾</span>
+    </button>
+
+  </header>
+
+  <!-- Slider Placeholder - Week 06 -->
+  <section
+    class="hero"
+    id="hero-slider"
+    aria-label="Movie slider placeholder"
+  >
+    <p>Slider — Week 06</p>
+  </section>
+
+  <!-- Movies Section -->
+  <main class="container">
+
+    <section
+      class="movies-grid"
+      id="movies-grid"
+      aria-label="Popular movies"
+    ></section>
+
+    <p
+      class="status-message"
+      id="status-message"
+      role="status"
+    >
+      Loading movies...
+    </p>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    © 2025 by Karyar Studio
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>
